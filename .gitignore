@@ -1,0 +1,5 @@
+# Ignore temporary files
+cricket.db
+__pycache__/
+.venv/
+.env

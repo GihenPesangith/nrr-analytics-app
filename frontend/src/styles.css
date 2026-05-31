@@ -1,0 +1,194 @@
+/* ==========================================================================
+   PREMIUM CRICKET NRR ANALYTICS STYLESHEET
+   ========================================================================== */
+
+:root {
+  --bg-main: #0b0f19;         /* Deep cinematic dark navy */
+  --bg-card: #131c2e;         /* Layered card background */
+  --border-glow: rgba(255, 255, 255, 0.05);
+  
+  /* Sports Accent Palette */
+  --accent-blue: #38bdf8;     /* Cyber Sky Blue */
+  --accent-green: #4ade80;    /* Cricket Pitch Green */
+  --accent-red: #f87171;      /* Leather Red Ball Crimson */
+  --text-muted: #94a3b8;
+}
+
+body {
+  background-color: var(--bg-main);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #f1f5f9;
+}
+
+/* --- 1. APP LAYOUT OVERHAUL --- */
+.app-layout {
+  display: flex;
+  background-color: var(--bg-main);
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+  height: 100vh;
+}
+
+/* --- 2. PREMIUM GLOW SIDEBAR --- */
+.sidebar {
+  width: 260px;
+  background-color: #080c14;
+  border-right: 1px solid var(--border-glow);
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar .logo {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  background: linear-gradient(to right, #ffffff, var(--text-muted));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 40px;
+  padding-left: 10px;
+}
+
+/* Sleek Menu Link Design */
+.sidebar nav .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  transition: all 0.2s ease-in-out;
+}
+
+.sidebar nav .nav-link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* Active State Left Accent Bar */
+.sidebar nav .nav-link.active {
+  color: var(--accent-blue);
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.12) 0%, rgba(56, 189, 248, 0) 100%);
+  border-left: 3px solid var(--accent-blue);
+  border-radius: 0 10px 10px 0;
+  padding-left: 13px; /* Balances out the border width */
+  font-weight: 600;
+}
+
+/* --- 3. HIGH-TECH METRIC CARDS --- */
+.match-card, .section {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-glow);
+  border-radius: 14px;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4);
+  padding: 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.match-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px -2px rgba(0, 0, 0, 0.6);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* --- 4. POLISHED TOURNAMENT TABLES --- */
+.table-container {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-glow);
+  background: #111927;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th {
+  background-color: #0e1524;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.8px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-glow);
+}
+
+td {
+  padding: 16px 20px;
+  color: #e2e8f0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* Row hover dynamic styling */
+tr:hover td {
+  background-color: rgba(255, 255, 255, 0.01);
+}
+
+/* --- 5. MODERN UI INTERACTIVE INPUTS --- */
+.selector, input[type="number"], input[type="text"], input[type="date"], select {
+  background-color: #0f172a !important;
+  border: 1px solid #273549 !important;
+  color: #ffffff !important;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.selector:focus, input:focus, select:focus {
+  border-color: var(--accent-blue) !important;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2) !important;
+}
+
+/* --- 6. BADGES AND STATS --- */
+.qualified-badge {
+  background: rgba(74, 222, 128, 0.1) !important;
+  color: var(--accent-green) !important;
+  border: 1px solid rgba(74, 222, 128, 0.2);
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  display: inline-block;
+  margin-top: 6px;
+}
+.delete-btn {
+
+  background: #dc2626;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 16px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  margin-top: 10px;
+}
+
+.delete-btn:hover {
+
+  background: #b91c1c;
+}
